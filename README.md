@@ -85,11 +85,10 @@ The application follows a simple and modular flow:
 
 | Level | Composition                  |
 | ----- | ---------------------------- |
-| 1     | Letters (A–Z, a–z)           |
-| 2     | Numbers (0–9)                |
-| 3     | Letters and Numbers          |
-| 4     | Letters and Symbols          |
-| 5     | Letters, Numbers and Symbols |
+| 1     | Numbers (0–9)                |
+| 2     | Letters and Numbers          |
+| 3     | Letters and Symbols          |
+| 4     | Letters, Numbers and Symbols |
 
 ---
 
@@ -114,7 +113,7 @@ python main.py
 
 ```text id="cc73pl"
 Enter the password length: 14
-Enter the password level (1-5): 5
+Enter the password level (1-4): 4
 
 Your password is: riverX#9kL!2pQ
 MAKE SURE YOU SAVED THE CODE!
