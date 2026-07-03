@@ -25,11 +25,10 @@ print("Valid length:", length)
 
 # χαρακτήρες
 randWords = ["apple", "house", "water", "light", "music", "phone", "table", "chair", "window", "door", "coffee", "bread", "cheese", "sugar", "salt", "river", "beach", "sun", "moon", "star", "cloud", "rain", "wind", "tree", "flower", "grass", "stone", "road", "car", "train", "plane", "book", "paper", "pen", "clock", "watch", "bag", "shirt", "shoes", "hat", "glass", "plate", "spoon", "fork", "knife", "bed", "pillow", "blanket", "dream", "smile", "laugh", "happy", "simple", "quick", "bright", "cool", "fresh", "clean", "soft", "strong"]
-level1_ch = string.ascii_letters
-level2_ch = string.digits
-level3_ch = string.ascii_letters + string.digits
-level4_ch = string.ascii_letters + string.punctuation
-level5_ch = string.ascii_letters + string.digits + string.punctuation
+level1_ch = string.digits
+level2_ch = string.ascii_letters + string.digits
+level3_ch = string.ascii_letters + string.punctuation
+level4_ch = string.ascii_letters + string.digits + string.punctuation
 
 
 #VALIDATION LEVEL
@@ -42,7 +41,6 @@ while True:
 
     break
 
-
 # δημιουργία password
 chars = None
 
@@ -54,8 +52,6 @@ elif password_level == "3":
     chars = level3_ch
 elif password_level == "4":
     chars = level4_ch
-elif password_level == "5":
-    chars = level5_ch
 
 randWord = random.choice(randWords)
 randWordLen = len(random.choice(randWords))
